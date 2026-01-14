@@ -1,0 +1,11 @@
+ID,Data,Canal,Tempo_Atendimento_Min,Status,Valor_Pedido
+1,2024-01-10,WhatsApp,5,Finalizado,450.00
+2,2024-01-10,TikTok,45,Abandonado,0.00
+3,2024-01-11,Google_Ads,10,Finalizado,1200.00
+4,2024-01-11,WhatsApp,2,Finalizado,300.00
+5,2024-01-12,TikTok,120,Abandonado,0.00
+6,2024-01-12,Instagram,15,Finalizado,600.00
+7,2024-01-13,Google_Ads,8,Finalizado,1500.00
+8,2024-01-13,TikTok,90,Abandonado,0.00
+9,2024-01-14,Instagram,20,Finalizado,550.00
+10,2024-01-14,WhatsApp,4,Finalizado,400.00
